@@ -27,7 +27,7 @@ Unlike computer vision—where flips, crops, and rotations preserve object label
 
 ---
 
-## 🧠 Methodology Overview (RWE)
+## ⚙️ Methodology Overview (RWE)
 
 <p align="center">
   <img src="fig3.png" alt="Fig. 3. Three-level wavelet packet tree and corresponding frequency ranges" width="85%">
