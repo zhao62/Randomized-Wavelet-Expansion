@@ -7,6 +7,7 @@
 [![Free PDF](https://img.shields.io/badge/PDF-Author's_Manuscript-brightgreen)](https://zhao62.github.io/Randomized-Wavelet-Expansion/Randomized-Wavelet-Expansion-Few-Shot-Fault-Diagnosis-Zhao-2022.pdf)
 [![Project Page](https://img.shields.io/badge/Website-Project_Page-informational)](https://zhao62.github.io/Randomized-Wavelet-Expansion/)
 [![Journal](https://img.shields.io/badge/IEEE_TIM-2022-orange)](https://doi.org/10.1109/TIM.2021.3130300)
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-Profile-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=k82TzLwAAAAJ&hl=en)
 
 ---
 
